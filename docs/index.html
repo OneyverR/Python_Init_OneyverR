@@ -618,6 +618,38 @@ ruta inexistente     -> 0    # caso borde</code></pre>
     </details>
   </div>
 
+  <h2>🏆 Reto Integrador — Cierre de Fundamentos</h2>
+  <p class="section-sub">
+    Un solo reto que combina <strong>todo</strong>: funciones, listas de diccionarios,
+    bucles, condicionales y casos borde. Marca el final del curso de fundamentos.
+  </p>
+
+  <!-- RETO 23 -->
+  <div class="card" data-reto="r23" style="border-color:var(--accent)">
+    <div class="card-head">
+      <div class="num" style="background:var(--accent)">23</div>
+      <h3>Analizador de jugadores</h3>
+      <span class="tag">integrador</span>
+      <label class="toggle"><input type="checkbox" class="chk" data-reto="r23"> Completado</label>
+    </div>
+    <div class="enunciado">
+      Dada una lista de jugadores (diccionarios con <code>nombre</code> y <code>goles</code>),
+      completa tres funciones: <code>total_goles</code>, <code>goleador</code> y
+      <code>promedio_goles</code>. Todas deben manejar la lista vacía.
+    </div>
+    <div class="file">📄 retos/06_integrador/reto_23_analizador.py</div>
+    <details>
+      <summary>Ver casos que debe pasar</summary>
+<pre><code>total_goles(equipo)     == 3
+goleador(equipo)        == "Pabón"
+promedio_goles(equipo)  == 1.0
+
+total_goles([])         == 0       # casos borde:
+goleador([])            is None    # lista vacía
+promedio_goles([])      == 0</code></pre>
+    </details>
+  </div>
+
   <div class="how">
     <h2 style="margin-top:0">¿Cómo los ejecuto?</h2>
     <pre><code># 1. Entorno virtual (una sola vez)
