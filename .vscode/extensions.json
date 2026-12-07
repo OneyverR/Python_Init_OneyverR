@@ -3,6 +3,7 @@
   "recommendations": [
     "ms-python.python",        // Soporte de Python (incluye el panel de Testing)
     "ms-python.vscode-pylance",// Autocompletado e inspección de tipos
+    "ms-python.autopep8",      // Formatea e indenta el código Python automáticamente
     "ritwickdey.LiveServer"    // Previsualizar docs/index.html en el navegador
   ]
 }
