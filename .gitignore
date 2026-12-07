@@ -10,6 +10,9 @@ __pycache__/
 # Caché de pytest
 .pytest_cache/
 
+# Archivos generados por los programas (salida, no codigo)
+pedidos.txt
+
 # Archivos de sistema
 .DS_Store
 Thumbs.db
