@@ -12,8 +12,8 @@ en las siguientes fases. Ese refactor *es* el aprendizaje.
 | Fase | Refuerza | Qué construyes | Estado |
 |------|----------|----------------|--------|
 | **0** | variables, tipos, listas, diccionarios, f-strings | Modelas jugadores y un partido; imprimes un resumen | 🟢 Hecha |
-| **1** | control de flujo (`if`, `for`) | Calcula goles del equipo, máximo goleador y resultado | 🟡 En curso |
-| 2 | funciones | Refactorizas la lógica en funciones reutilizables | ⚪ |
+| **1** | control de flujo (`if`, `for`) | Calcula goles del equipo, máximo goleador y resultado | ✅ Hecha |
+| **2** | funciones | Refactoriza la lógica en funciones reutilizables | 🟡 En curso |
 | 2 | funciones | Refactorizas la lógica en funciones reutilizables | ⚪ |
 | 3 | ficheros + errores | Lees los datos desde un CSV real | ⚪ |
 | 4 | NumPy / pandas | Estadísticas: medias, tablas, agrupaciones | ⚪ |
@@ -23,14 +23,15 @@ en las siguientes fases. Ese refactor *es* el aprendizaje.
 ## Ejecutar la fase actual
 
 ```bash
-python proyecto_deportes/fase_1_analisis.py
+python proyecto_deportes/fase_2_funciones.py
 ```
 
-Y para verificar tu solución de la Fase 1:
+Y para verificar tu solución:
 
 ```bash
 pytest proyecto_deportes -v
 ```
 
-La Fase 1 es **guiada**: abre `fase_1_analisis.py` y completa los 4 `# TODO`
-con `for` e `if`. Cuando los 3 tests estén en verde, la fase está superada.
+La Fase 2 es **guiada**: abre `fase_2_funciones.py` y completa las tres funciones
+(`calcular_goles_equipo`, `maximo_goleador`, `resultado_partido`). Cuando los tests
+estén en verde, la fase está superada. Es el refactor en funciones de la Fase 1.
